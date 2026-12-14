@@ -1,0 +1,3 @@
+llvm-mingw-*/
+*.tar.xz
+build/
